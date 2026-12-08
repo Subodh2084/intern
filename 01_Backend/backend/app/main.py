@@ -21,6 +21,7 @@ STATUS_CODES = {
 }
 
 
+
 @asynccontextmanager
 async def lifespan(_app: FastAPI):
     init_database(include_users=False)
