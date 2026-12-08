@@ -25,7 +25,7 @@ STATUS_CODES = {
 @asynccontextmanager
 async def lifespan(_app: FastAPI):
     init_database(include_users=False)
-    yield
+    yield result
 
 
 app = FastAPI(title="Intern Task Management API", version="1.0.0", lifespan=lifespan)
