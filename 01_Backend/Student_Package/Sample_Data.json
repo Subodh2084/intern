@@ -1,0 +1,48 @@
+{
+  "users": [
+    {
+      "name": "Student One",
+      "email": "student1@example.test",
+      "password": "ExamStudent!2026",
+      "role": "member"
+    },
+    {
+      "name": "Student Two",
+      "email": "student2@example.test",
+      "password": "ExamStudent!2026",
+      "role": "member"
+    }
+  ],
+  "projects": [
+    {
+      "id": "p1",
+      "name": "HR Management",
+      "description": "Sample project"
+    },
+    {
+      "id": "p2",
+      "name": "Employee Dashboard",
+      "description": "Sample project"
+    }
+  ],
+  "task_examples": [
+    {
+      "title": "Review login",
+      "description": "Sample task",
+      "status": "PENDING",
+      "priority": "HIGH",
+      "dueDate": null,
+      "projectId": "p1",
+      "ownerEmail": "student1@example.test"
+    },
+    {
+      "title": "Test dashboard",
+      "description": "Sample task",
+      "status": "IN_PROGRESS",
+      "priority": "MEDIUM",
+      "dueDate": null,
+      "projectId": "p2",
+      "ownerEmail": "student2@example.test"
+    }
+  ]
+}

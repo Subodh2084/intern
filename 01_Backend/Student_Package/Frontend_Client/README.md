@@ -1,0 +1,2 @@
+# Four-hour backend exam companion client
+Read ../README.md for detailed setup and test credentials. This folder contains only an HTML/JavaScript client; no backend is bundled. Double-click Start_Client.bat or run `python -m http.server 5500 --bind 127.0.0.1`. Open http://127.0.0.1:5500. Configure your own REST and GraphQL URLs. Use REST for authentication, edit/delete/detail/status; switch to GraphQL for project listing, task listing and creation. Register the test accounts in your own backend first. The client does not prove database persistence or security by itself.

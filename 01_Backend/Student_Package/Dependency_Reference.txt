@@ -1,0 +1,4 @@
+Examiner should preinstall or cache compatible packages before the timer starts.
+Python 3.12 or 3.13, Git, VS Code, PostgreSQL (or examiner-approved SQLite), modern browser.
+Python packages: fastapi, uvicorn, sqlalchemy, pydantic, ariadne, PyJWT, pytest, httpx; psycopg[binary] for PostgreSQL; a secure password hashing library or standard-library PBKDF2.
+Choose compatible versions and record them in your own dependency file.

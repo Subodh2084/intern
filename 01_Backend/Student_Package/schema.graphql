@@ -1,0 +1,12 @@
+type User { id: ID!, name: String!, email: String!, role: String! }
+type Project { id: ID!, name: String!, description: String! }
+type Task { id: ID!, title: String!, description: String!, status: String!, priority: String!, dueDate: String, projectId: ID!, ownerId: ID!, createdAt: String!, updatedAt: String! }
+input TaskInput { title: String!, description: String = "", status: String!, priority: String!, dueDate: String, projectId: ID! }
+type Query {
+  me: User!
+  getProjects: [Project!]!
+  getTasks(limit: Int = 20, offset: Int = 0, status: String): [Task!]!
+}
+type Mutation {
+  createTask(input: TaskInput!): Task!
+}
